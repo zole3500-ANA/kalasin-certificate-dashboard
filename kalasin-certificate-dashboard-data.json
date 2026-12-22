@@ -1,6 +1,6 @@
 {
   "source": "https://drive.google.com/drive/folders/1nWJa_JXYKz-sbqtKktMy1JBpXJMxiVv8",
-  "updated_at": "2026-12-22 10:08:14",
+  "updated_at": "2026-12-22 18:10:14",
   "districts": [
     "อำเภอเมืองกาฬสินธุ์",
     "อำเภอนามน",
@@ -3447,43 +3447,8 @@
       "folder_url": "https://drive.google.com/drive/folders/1YLP1Iy879ze5kmxm7sfwF0zkg3brH14s",
       "folder_modified": "Jun 30",
       "uploaded": true,
-      "file_count": 6,
+      "file_count": 1,
       "files": [
-        {
-          "id": "1mM4jmQufkK8sdzcWOebXfthn-ZKbUrqy",
-          "name": "IMG_3441.JPG",
-          "is_folder": false,
-          "modified": "Jul 22",
-          "url": "https://drive.google.com/file/d/1mM4jmQufkK8sdzcWOebXfthn-ZKbUrqy/view"
-        },
-        {
-          "id": "1svm4SSI7yFCJM18F57ZkNwhn9PtOGPr8",
-          "name": "IMG_3442.JPG",
-          "is_folder": false,
-          "modified": "Jul 22",
-          "url": "https://drive.google.com/file/d/1svm4SSI7yFCJM18F57ZkNwhn9PtOGPr8/view"
-        },
-        {
-          "id": "1K1gy3EVoCSqxTqrr4uC6DHCRZjiaVCxZ",
-          "name": "IMG_3443.JPG",
-          "is_folder": false,
-          "modified": "Jul 22",
-          "url": "https://drive.google.com/file/d/1K1gy3EVoCSqxTqrr4uC6DHCRZjiaVCxZ/view"
-        },
-        {
-          "id": "1OAZYWkP-YjE8_MrscNF3LAqZATXq0vJ5",
-          "name": "IMG_3444.JPG",
-          "is_folder": false,
-          "modified": "Jul 22",
-          "url": "https://drive.google.com/file/d/1OAZYWkP-YjE8_MrscNF3LAqZATXq0vJ5/view"
-        },
-        {
-          "id": "1g4YypW8saQJ1IiqL7I7_7dG6sF_Po0tC",
-          "name": "IMG_3445.JPG",
-          "is_folder": false,
-          "modified": "Jul 22",
-          "url": "https://drive.google.com/file/d/1g4YypW8saQJ1IiqL7I7_7dG6sF_Po0tC/view"
-        },
         {
           "id": "1nncGoTuKWA7itZhlYTmJ2Sx-CelCs6Y_",
           "name": "ณิชชา แก้วมงคล รพ.สต.บ้านโนนเขวา.jpg",
